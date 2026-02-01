@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS მაგალითები 1-15</title>
+<style>
+/* 1) box-sizing: border-box */
+.box1 {
+    width: 150px;
+    padding: 20px;
+    border: 5px solid black;
+    box-sizing: border-box; /* padding + border არ აღემატება 150px */
+    background-color: lightblue;
+    margin-bottom: 20px;
+}
+
+/* 2) padding ტექსტისთვის */
+.box2 {
+    padding: 30px; /* ტექსტი არ ეხება კედელს */
+    background-color: lightgreen;
+    margin-bottom: 20px;
+}
+
+/* 3) ორი ყუთი გვერდით margin-ით */
+.container {
+    display: flex;
+    gap: 20px; /* 20px სივრცე ყუთებს შორის */
+    margin-bottom: 20px;
+}
+.box3a, .box3b {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+}
+
+/* 4) 2px solid red საზღვარი */
+.box4 {
+    border: 2px solid red;
+    width: 150px;
+    height: 100px;
+    background-color: lightyellow;
+    margin-bottom: 20px;
+}
+
+/* 5) კუთხეების გაბლანტება */
+.box5 {
+    width: 150px;
+    height: 100px;
+    background-color: lightcoral;
+    border-radius: 15px; /* რბილი კუთხეები */
+    margin-bottom: 20px;
+}
+
+/* 6) ტექსტი ზომით 24px */
+.text6 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* 7) ტექსტი bold და normal */
+.text7-bold {
+    font-weight: 700; /* bold */
+}
+
+.text7-normal {
+    font-weight: 400; /* normal */
+    margin-bottom: 20px;
+}
+
+/* 8) ტექსტი Arial vs Times New Roman */
+.text8-arial {
+    font-family: Arial, sans-serif;
+}
+
+.text8-times {
+    font-family: "Times New Roman", serif;
+    margin-bottom: 20px;
+}
+
+/* 9) letter-spacing */
+.text9 {
+    letter-spacing: 2px; /* სიმბოლოები დაშორებულია */
+    margin-bottom: 20px;
+}
+
+/* 10) underline / line-through */
+.text10-underline {
+    text-decoration: underline;
+}
+
+.text10-line {
+    text-decoration: line-through;
+    margin-bottom: 20px;
+}
+
+/* 11) word-spacing */
+.text11 {
+    word-spacing: 10px; /* სიტყვები დაშორებულია */
+    margin-bottom: 20px;
+}
+
+/* 12) line-height */
+.text12 {
+    line-height: 2; /* double spacing */
+    margin-bottom: 20px;
+}
+
+/* 13) italic ტექსტი */
+.text13 {
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+/* 14) uppercase / lowercase */
+.text14-upper {
+    text-transform: uppercase;
+}
+
+.text14-lower {
+    text-transform: lowercase;
+    margin-bottom: 20px;
+}
+
+/* 15) text-indent */
+.text15 {
+    text-indent: 50px; /* პირველი ხაზი დაშორებულია მარცხენა კუთხიდან */
+    margin-bottom: 20px;
+}
+</style>
+</head>
+<body>
+
+<h2>1) box-sizing: border-box</h2>
+<div class="box1">Box 1</div>
+
+<h2>2) padding ტექსტისთვის</h2>
+<div class="box2">Text with padding around it</div>
+
+<h2>3) ორი ყუთი გვერდით margin-ით</h2>
+<div class="container">
+    <div class="box3a"></div>
+    <div class="box3b"></div>
+</div>
+
+<h2>4) 2px solid red საზღვარი</h2>
+<div class="box4"></div>
+
+<h2>5) კუთხეების გაბლანტება</h2>
+<div class="box5"></div>
+
+<h2>6) ტექსტი 24px ზომით</h2>
+<p class="text6">This is 24px text</p>
+
+<h2>7) bold vs normal</h2>
+<p class="text7-bold">Bold text</p>
+<p class="text7-normal">Normal text</p>
+
+<h2>8) Arial vs Times New Roman</h2>
+<p class="text8-arial">This text is Arial</p>
+<p class="text8-times">This text is Times New Roman</p>
+
+<h2>9) letter-spacing 2px</h2>
+<p class="text9">Letters are spaced out</p>
+
+<h2>10) underline / line-through</h2>
+<p class="text10-underline">This text is underlined</p>
+<p class="text10-line">This text has line-through</p>
+
+<h2>11) word-spacing 10px</h2>
+<p class="text11">Words are spaced out by 10px</p>
+
+<h2>12) double spacing</h2>
+<p class="text12">This paragraph has double line spacing to make it easier to read.</p>
+
+<h2>13) italic text</h2>
+<p class="text13">This text is italic</p>
+
+<h2>14) uppercase / lowercase</h2>
+<p class="text14-upper">This text is uppercase</p>
+<p class="text14-lower">THIS TEXT IS LOWERCASE</p>
+
+<h2>15) text-indent 50px</h2>
+<p class="text15">This paragraph has the first line indented by 50px, making it start further from the left edge.</p>
+
+</body>
+</html>

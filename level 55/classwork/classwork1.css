@@ -1,0 +1,21 @@
+
+.p1 {
+    font-size: 16px; 
+}
+
+.p2 {
+    font-size: 20px; 
+}
+
+.p3 {
+    font-size: 24px; 
+}
+
+.p4 {
+    font-size: 30px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}

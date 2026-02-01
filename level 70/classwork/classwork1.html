@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>მოკლე მაგალითი</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;display:flex;justify-content:center;align-items:center;height:100vh;margin:0;background:#f6fbff}
+    #myCard{padding:16px;border:1px solid #ddd;border-radius:8px;background:white}
+    .on{box-shadow:0 6px 18px rgba(0,0,0,0.08);transform:translateY(-4px)}
+  </style>
+</head>
+<body>
+  <div id="myCard">
+    <strong>ეს ჩემი ელემენტია</strong>
+    <div><button id="btn">Toggle style</button></div>
+  </div>
+  <script>
+    const myCard = document.getElementById('myCard');
+    console.log('myCard:', myCard);
+    document.getElementById('btn').addEventListener('click', ()=>{
+      myCard.classList.toggle('on');
+      console.log('toggled:', myCard.classList.contains('on'));
+    });
+  </script>
+</body>
+</html>

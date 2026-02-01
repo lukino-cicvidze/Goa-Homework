@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"> <!-- Required attribute -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive design -->
+  <meta name="description" content="Examples of HTML elements with attributes">
+  <title>HTML Attribute Examples</title>
+
+  <!-- Linking an external CSS file -->
+  <link rel="stylesheet" href="styles.css" type="text/css" media="all">
+</head>
+<body>
+
+  <!-- Heading -->
+  <h1 title="Main page heading">HTML Elements with Attributes</h1>
+
+  <!-- Image -->
+  <img src="image.jpg" alt="Description of the image" width="300" height="200" loading="lazy">
+
+  <!-- Hyperlink -->
+  <a href="https://example.com" target="_blank" rel="noopener noreferrer" title="Visit external website">Visit Website</a>
+
+  <!-- Buttons -->
+  <button type="button">Standard Button</button>
+  <button type="submit" disabled>Submit (Disabled)</button>
+
+  <!-- Text Input -->
+  <input type="text" name="fullname" id="fullname" placeholder="Enter full name" required maxlength="50">
+
+  <!-- Password Input -->
+  <input type="password" name="password" placeholder="Password" required minlength="6">
+
+  <!-- Email Input -->
+  <input type="email" name="email" placeholder="Email address">
+
+  <!-- Form -->
+  <form action="/submit" method="POST" autocomplete="on" novalidate target="_self">
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required>
+
+    <label for="message">Message:</label>
+    <textarea name="message" id="message" rows="4" cols="50" placeholder="Write something..."></textarea>
+
+    <button type="submit">Send</button>
+  </form>
+
+  <!-- Dropdown (select) -->
+  <label for="language">Choose a language:</label>
+  <select name="language" id="language" required>
+    <option value="">--Select--</option>
+    <option value="en">English</option>
+    <option value="ka">Georgian</option>
+  </select>
+
+  <!-- Video Element -->
+  <video src="video.mp4" controls autoplay muted loop width="400" height="300" poster="thumbnail.jpg"></video>
+
+  <!-- Audio Element -->
+  <audio src="audio.mp3" controls autoplay loop></audio>
+
+  <!-- Script -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e0e8ff;
+}
+
+.card {
+  background: white;
+  width: 320px;
+  border-radius: 16px;
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-content {
+  padding: 24px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 16px;
+}
+
+.description {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.plan {
+  background: #f5f7ff;
+  padding: 16px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.plan-info span {
+  display: block;
+  font-size: 14px;
+  color: #666;
+}
+
+.change {
+  background: none;
+  border: none;
+  color: #3829e0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.change:hover {
+  text-decoration: underline;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  background: #3829e0;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.btn-primary:hover {
+  background: #2f24c9;
+}
+
+.btn-secondary {
+  background: none;
+  border: none;
+  color: #777;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-secondary:hover {
+  color: black;
+}

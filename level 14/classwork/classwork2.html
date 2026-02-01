@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Two Image Grid</title>
+  <style>
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      padding: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .item {
+      text-align: center;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    .item img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 8px;
+    }
+    .title {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+    .info {
+      font-size: 1rem;
+      color: #555;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="item">
+      <div class="title">Title 1</div>
+      <img src="https://via.placeholder.com/300x200" alt="Image 1">
+      <div class="info">This is a small info about image 1.</div>
+    </div>
+    <div class="item">
+      <div class="title">Title 2</div>
+      <img src="https://via.placeholder.com/300x200" alt="Image 2">
+      <div class="info">This is a small info about image 2.</div>
+    </div>
+  </div>
+</body>
+</html>

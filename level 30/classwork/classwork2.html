@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS სტილების ტიპები</title>
+
+  <!-- 
+    Internal CSS იწერება <style> ტეგში, რომელიც ყოველთვის <head> ნაწილში უნდა იყოს.
+    აქ სტილები ედება კლასებს ან ელემენტებს პირდაპირ HTML დოკუმენტში.
+  -->
+  <style>
+    .internal {
+      color: blue;
+      font-size: 20px;
+      font-style: italic;
+    }
+  </style>
+
+  <!-- 
+    External CSS უკავშირდება ცალკე ფაილს, რომელიც გვაქვს შენახული იგივე საქაღალდეში სახელით style.css.
+    <link> ტეგი გამოიყენება გარეთ დაწერილი სტილის მისაერთებლად.
+  -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 
+    Inline CSS იწერება პირდაპირ HTML ელემენტის შიგნით style="" ატრიბუტით.
+    აქ სტილი გადაეცემა კონკრეტულ ელემენტს (მაგალითად <p>).
+  -->
+  <p style="color: red; font-size: 18px; font-weight: bold;">
+    ეს პარაგრაფი გასტილებულია Inline სტილით.
+  </p>
+
+  <!-- 
+    ეს პარაგრაფი იყენებს Internal CSS-ს, რადგან მას აქვს კლასი "internal",
+    რომელიც აღწერილია <head> ში <style> ბლოკში.
+  -->
+  <p class="internal">
+    ეს პარაგრაფი გასტილებულია Internal სტილით.
+  </p>
+
+  <!-- 
+    ეს პარაგრაფი იყენებს External CSS-ს, კლასის სახელით "external",
+    რომელიც აღწერილია ცალკე ფაილში (style.css).
+  -->
+  <p class="external">
+    ეს პარაგრაფი გასტილებულია External სტილით.
+  </p>
+
+</body>
+</html>

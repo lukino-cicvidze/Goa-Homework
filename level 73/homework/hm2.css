@@ -1,0 +1,82 @@
+/* 4) ბარათი hover-ზე ბრუნდება */
+.card {
+    width: 150px;
+    height: 150px;
+    background-color: coral;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    transition: transform 0.5s; /* transition გამოყენება hover-ზე */
+    cursor: pointer;
+}
+.card:hover {
+    transform: rotateY(180deg); /* ბრუნდება Y ღერძზე */
+}
+
+/* 5) ელემენტი მოძრაობს მუდმივად Y ღერძზე */
+.moving-box {
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: moveY 3s linear infinite alternate;
+}
+@keyframes moveY {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(200px); }
+}
+
+/* 6) body ფონის ანიმაცია 5 წამში */
+body {
+    animation: bodyColor 5s linear infinite;
+}
+@keyframes bodyColor {
+    0%   { background-color: white; }
+    25%  { background-color: lightblue; }
+    50%  { background-color: lightgreen; }
+    75%  { background-color: lightpink; }
+    100% { background-color: white; }
+}
+
+/* 7) progress ბარი */
+.progress-container {
+    width: 80%;
+    height: 30px;
+    background-color: #eee;
+    margin: 20px auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background-color: #4caf50;
+    animation: progress 4s linear forwards;
+}
+@keyframes progress {
+    0% { width: 0%; }
+    100% { width: 100%; }
+}
+
+/* 8) ტექსტის შემოსრიალება მარცხნიდან */
+.slide-text {
+    opacity: 0;
+    transform: translateX(-100%);
+    animation: slideIn 2s forwards;
+    margin: 20px;
+}
+@keyframes slideIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
